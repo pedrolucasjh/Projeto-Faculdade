@@ -163,3 +163,33 @@ header {
     max-width: 250px;
     height: auto;
 }
+
+@media (max-width: 768px) {
+    .container-dos-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pagina-de-planos {
+        margin: 20px auto;
+        padding: 15px;
+        width: 90%;
+    }
+
+    .plano-card {
+        min-width: 0;
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    .logomarca {
+        max-width: 200px;
+    }
+
+    button {
+        padding: 10px 30px;
+    }
+}

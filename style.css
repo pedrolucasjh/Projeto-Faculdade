@@ -113,6 +113,7 @@ button {
     display: flex;
     justify-content: center;
     gap: 20px;
+    flex-direction: row;
 }
 
 * {
@@ -179,6 +180,11 @@ header {
     .plano-card {
         min-width: 0;
         width: 100%;
+    }
+
+    .beneficios-incluidos {
+        flex-direction: column;
+        gap: 10px;
     }
 
     h1 {
